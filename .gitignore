@@ -1,0 +1,17 @@
+# Intentionally untracked per project guidelines
+project-2.md
+
+# Build/run artifacts
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Submission archive (regenerated from project files)
+AM1-AM2.zip
+
+# Raw dataset zip (regenerable via src/01_download_data.py)
+data/raw/ml-latest-small.zip
+
+# OS junk
+.DS_Store

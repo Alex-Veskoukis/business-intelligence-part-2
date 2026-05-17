@@ -1,0 +1,11 @@
+movieId,title,genres,content_score,collaborative_score,hybrid_score
+296,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,4.779396268145204,4.572487192910388,4.644905369242574
+858,"Godfather, The (1972)",Crime|Drama,4.415137775531606,4.721430367235039,4.614227960138837
+3266,Man Bites Dog (C'est arrivé près de chez vous) (1992),Comedy|Crime|Drama|Thriller,4.779396268145204,4.476922135519843,4.58278808193872
+3275,"Boondock Saints, The (2000)",Action|Crime|Drama|Thriller,4.778202906989664,4.466429754405426,4.5755503578099095
+177593,"Three Billboards Outside Ebbing, Missouri (2017)",Crime|Drama,4.415137775531606,4.645888603502375,4.565125813712606
+1221,"Godfather: Part II, The (1974)",Crime|Drama,4.415137775531606,4.60980386560901,4.541670734081919
+7153,"Lord of the Rings: The Return of the King, The (2003)",Action|Adventure|Drama|Fantasy,4.430395572156266,4.591322650872712,4.534998173321956
+1387,Jaws (1975),Action|Horror,4.360661589078792,4.612007547852336,4.524036462281596
+475,In the Name of the Father (1993),Drama,4.3061751092305265,4.621086279745373,4.510867370065176
+27156,"Neon Genesis Evangelion: The End of Evangelion (Shin seiki Evangelion Gekijô-ban: Air/Magokoro wo, kimi ni) (1997)",Action|Animation|Drama|Fantasy|Sci-Fi,4.407566035466319,4.560418057784081,4.5069198499728635
