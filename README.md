@@ -36,6 +36,7 @@ with recommender systems is assumed.
 14. [Configuration knobs](#14-configuration-knobs)
 15. [Reproducibility](#15-reproducibility)
 16. [Troubleshooting](#16-troubleshooting)
+17. [Before submission](#17-before-submission)
 
 ---
 
@@ -853,3 +854,37 @@ regenerated.
 | The Streamlit page is blank | Hard-refresh the browser (`Cmd+Shift+R` or `Ctrl+F5`); if that does not help, kill the server with `Ctrl+C` and re-launch. |
 | Training takes well under a minute and the metrics look random | The ratings file is probably truncated. Confirm with `wc -l data/raw/ml-latest-small/ratings.csv` — the count should be ~100,837 (one row is the header). |
 | Want to tweak hyperparameters | Edit the constants in `src/02_train_evaluate.py` listed in Section 14, then re-run that script. |
+
+---
+
+## 17. Before submission
+
+Once you have:
+
+- read through the code and the explanations in Sections 8 – 12,
+- run the three scripts end to end,
+- inspected the metrics in `outputs/tables/` and the figures in
+  `outputs/figures/`,
+- launched the web application and confirmed the recommendations make
+  sense for a few different users,
+
+the project is ready to submit — except for one personal step you must
+do yourself: **fill in your own name on the two deliverable documents**.
+They currently contain placeholder text.
+
+1. Open [report/Part_II_Report.docx](report/Part_II_Report.docx) in
+   Microsoft Word (or any editor that handles `.docx` files — Google
+   Docs, LibreOffice Writer, Apple Pages all work).
+   On the cover page, find the line
+   `Students: AM1 Name Surname, AM2 Name Surname` and replace it with
+   your full name(s) and student registration number(s). Update the
+   date on the line below if you wish. Save the file.
+
+2. Open [presentation/Part_II_Presentation.pptx](presentation/Part_II_Presentation.pptx)
+   in Microsoft PowerPoint (or Keynote / LibreOffice Impress / Google
+   Slides). On slide 1, find the subtitle line
+   `Student names and AM numbers` and replace it with your name(s) and
+   registration number(s). Save the file.
+
+After doing both, the report and presentation correctly identify you as
+the author and the project is ready to hand in.
