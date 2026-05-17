@@ -6,9 +6,7 @@ University project — **Topic 2.2: Implementation of a Recommendation System**
 A hybrid movie recommender on the **MovieLens latest-small** dataset
 (~100k ratings, 610 users, 9,742 movies) combining a content-based model
 with a collaborative-filtering model and serving the results through a
-Streamlit web app. The repo also ships scripts that auto-generate the
-required Word report and PowerPoint deck from the live evaluation
-results.
+Streamlit web app.
 
 ---
 
